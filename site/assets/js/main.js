@@ -86,7 +86,7 @@
         .then(function (res) {
           if (res.ok) {
             form.reset();
-            if (status) { status.className = "form-status ok"; status.textContent = "Thanks — we got your inquiry and will reach out shortly."; }
+            if (status) { status.className = "form-status ok"; status.textContent = "Thanks — you're on the list. Waitlist calls start the first week of January 2027, and we'll reach out then. Questions sooner? Text us at (518) 738-9750."; }
           } else {
             if (status) { status.className = "form-status bad"; status.textContent = res.error || "Something went wrong. Please try again or text us."; }
           }
