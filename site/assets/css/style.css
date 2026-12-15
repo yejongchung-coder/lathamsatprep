@@ -324,6 +324,10 @@ section.blue .diff-item h3 { color: var(--navy); }
 .article h2 { margin-top: 1.6em; }
 
 /* ---------- misc ---------- */
+.creative-figure { margin: 44px auto 0; max-width: 980px; }
+.creative-figure img, .creative-figure video { width: 100%; height: auto; display: block; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.creative-figure figcaption { margin-top: 14px; color: var(--muted); font-weight: 700; font-size: 0.95rem; }
+.page-hero .btn-row { justify-content: center; }
 .page-hero { padding: 70px 0 60px; background: linear-gradient(180deg, var(--sky-soft), #fff); text-align: center; }
 .page-hero .kicker { margin-bottom: 16px; }
 .page-hero p.lead { max-width: 44rem; margin: 14px auto 0; }
