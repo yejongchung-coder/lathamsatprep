@@ -171,7 +171,15 @@ def _send_sms(to: str, body: str) -> bool:
 
 
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
-INTERESTS = {"sat": "SAT Prep", "consulting": "College Consulting"}
+INTERESTS = {
+    "sat": "SAT Prep",
+    "sat-waitlist": "Summer 2027 SAT waitlist",
+    "consulting": "College Consulting",
+    "consulting-waitlist": "College consulting waitlist",
+    "essay": "Essay coaching",
+    "mentorship": "Mentorship",
+    "not-sure": "Not sure yet",
+}
 SOURCES = {"referral": "Referral", "online": "Online"}
 
 
