@@ -235,6 +235,19 @@ section:not(.blue) .diff-item { border-top-color: var(--line); }
   margin: 12px 0 0; color: var(--gold-dark);
   font: 600 0.8125rem/1.5 var(--font); letter-spacing: 0.18em; text-transform: uppercase;
 }
+.acceptance-feature {
+  max-width: 520px; margin: 0 auto 48px; text-align: center;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: hidden; box-shadow: var(--shadow); padding: 28px 24px 24px;
+}
+.acceptance-feature .acceptance-title {
+  font: 500 2rem/1.15 var(--serif); color: var(--navy); margin: 0 0 20px;
+}
+.acceptance-feature img { width: 100%; height: auto; border-radius: 2px; background: #fff; }
+.acceptance-feature .acceptance-cap {
+  margin: 18px 0 0; color: var(--navy);
+  font: 600 1rem/1.5 var(--font);
+}
 
 /* ---------- contact ---------- */
 .contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 32px; align-items: start; }
