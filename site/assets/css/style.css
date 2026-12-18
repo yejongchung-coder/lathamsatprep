@@ -235,7 +235,21 @@ section:not(.blue) .diff-item { border-top-color: var(--line); }
   margin: 12px 0 0; color: var(--gold-dark);
   font: 600 0.8125rem/1.5 var(--font); letter-spacing: 0.18em; text-transform: uppercase;
 }
+.harvard-strip {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 4px 18px; padding: 11px 16px; text-align: center; text-decoration: none;
+  background: var(--navy); color: var(--ivory);
+  border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold);
+  font: 500 0.95rem/1.4 var(--font);
+}
+.harvard-strip strong { font-family: var(--serif); font-weight: 600; letter-spacing: 0.01em; }
+.harvard-strip-link {
+  color: var(--gold); font-weight: 700; font-size: 0.82rem;
+  letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+}
+.harvard-strip:hover .harvard-strip-link { text-decoration: underline; }
 .acceptance-feature {
+  scroll-margin-top: 120px;
   max-width: 520px; margin: 0 auto 48px; text-align: center;
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
   overflow: hidden; box-shadow: var(--shadow); padding: 28px 24px 24px;
